@@ -100,6 +100,6 @@ If you encounter a bug, you may create a [GitHub Issue](https://github.com/macke
 
 &nbsp; 
 
-This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a [GitHub Issue](https://github.com/mackenzieleach/screwthereview/issues). Once you have added your code, you can create a [pull request](https://github.com/mackenzieleach/screwthereview/pulls). It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The pull request will be reviewed by a repository maintainer and changes may be requested if needed.
+This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a [GitHub Issue](https://github.com/mackenzieleach/screwthereview/issues).Click the green icon "New pull request" and set `compare:` to your branch. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The pull request will be reviewed by a repository maintainer and changes may be requested if needed. 
 
 &nbsp; 
