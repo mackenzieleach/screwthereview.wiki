@@ -12,3 +12,10 @@
 &nbsp;
 
 # User Guide: Table of Contents
+1. [Screw the Review: Overview](https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-User-Guide#screw-the-review-overview)
+1. [Running the Application](https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-User-Guide#running-the-application)
+1. [Using the Software](https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-User-Guide#using-the-software)
+1. [Report a Bug](https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-User-Guide#report-a-bug)
+1. [Known Bugs](https://github.com/mackenzieleach/screwthereview/wiki/Screw-the-Review:-User-Guide#known-bugs)
+
+&nbsp;
