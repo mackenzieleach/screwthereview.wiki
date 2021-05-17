@@ -39,10 +39,25 @@ This section provides more details about each component of the client code repos
 
 ## Building the Software
 
+&nbsp; 
+
 ## Testing the Software
+
+&nbsp; 
 
 ## Adding Tests
 
+&nbsp; 
+
 ## Building a Release
 
+&nbsp; 
+
 ## Issues & Pull Requests
+If you encounter a bug, you may create a **Github Issue** to report the bug. Your issue should include a descriptive title, the exact steps you took to encounter the bug, what operating system and browser you are using, and any applicable screenshots of the bug. 
+
+&nbsp; 
+
+This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a **Github Issue**. Once you have added your code, you can create a **pull request**. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The pull request will be reviewed by a repository maintainer and changes may be requested if needed.
+
+&nbsp; 
