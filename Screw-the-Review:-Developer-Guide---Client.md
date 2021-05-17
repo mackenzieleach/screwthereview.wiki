@@ -42,7 +42,6 @@ There are a few important things that you will need to do before you start makin
 1. **Checkout a New Branch:** You will need to checkout a new branch by using the command `git checkout -b <branch-name>`. On this branch you can edit, commit and push your code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch. 
 1. **Airbnb Style Guide:** This repository uses the [Airbnb Style Guide](https://github.com/airbnb/javascript) for JavaScript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
 
-
 &nbsp; 
 
 ## Building & Running the Software
@@ -54,7 +53,7 @@ At this point, you are ready to deploy the application to a web browser using `l
 
 &nbsp; 
 
-For more information about how to navigate Screw the Review and its features, please visit the Screw the Review User Guide located in this repositories Wiki.
+For more information about how to navigate Screw the Review and its features, please visit the Screw the Review User Guide located in this repository's Wiki.
 
 &nbsp; 
 
