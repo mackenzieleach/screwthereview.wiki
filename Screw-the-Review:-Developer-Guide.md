@@ -17,7 +17,8 @@ To obtain the source code for this repository:
 &nbsp; 
 
 ## Repository Structure
-This section provides more details about each component of the client code repository. For more information about the sever repository, please visit the developer guide located at <https://github.com/luuuk/screwthereview-server/wiki>    
+This section provides more details about each component of the client code repository. For more information about the sever repository, please visit the developer guide located at <https://github.com/luuuk/screwthereview-server/wiki>   
+  -**.github/workflows**: This folder contains the YAML scripts that run this GitHub Actions for this repository. 
   - **Mockups:** This directory contains our team's official UI Mockups for each page that we will be building for the application. It includes the landing page, search, category wheel, about, account and experience result pages.   
   - **Reports:** This directory contains our team's weekly status reports for the course as well as a status report template.   
   - **__mocks__:** This directory contains files that allow the testing CI to properly handle CSS and JSX formatting.
