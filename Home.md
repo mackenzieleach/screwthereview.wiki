@@ -1,0 +1,48 @@
+# Screw the Review: Developer Guide
+Welcome to the Screw the Review Developer Guide! This guide is indented for developers that would like to contribute to the client code base for our application. After completing this guide, you be able to run all tests in the repository and deploy the website to http://localhost:3000/ from your computer. If you chose, you will also be able to spin up a local server <https://github.com/luuuk/screwthereview-server>, although this is not necessary to interact with the client code in this repository. 
+
+&nbsp; 
+
+## Server Repository
+**Screw the Review Server:**  Screw the Review has a server with repository code hosted at <https://github.com/luuuk/screwthereview-server>. There are two options:
+- **Option 1**: You can follow the Developer Guide hosted at <https://github.com/luuuk/screwthereview-server/wiki>to spin up the server. This is recommended for developers who would like to make changes to the code in the server repository. 
+- **Option 2**: You can continue through this guide without creating a local server. The Heroku server runs continually and supports both the official website and development environments with local host. This option is best if you are soley interested in contributing to the client code base.
+
+&nbsp; 
+
+## Source Code 
+To obtain the source code for this repository and install the necessary packages needed, follow the steps below:
+1. **Create a Github Account:** If you do not have a Github Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create a repository. You will want to save your username and password as these will be needed later in cloning a repository. 
+1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/mackenzieleach/screwthereview.git`. If this is your first time cloning a repository from Github, you will be prompted to enter your username and password before proceeding. 
+1. **Install Node.js:** In order to use this application, you will need to have Node installed. You can do this by navigating to <https://nodejs.org/en/download/> and selecting the appropriate installer for your operating system. 
+1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
+1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
+
+&nbsp; 
+
+## Repository Structure
+This section provides more details about each component of the client code repository. For more information about the sever repository, please visit the developer guide located at <https://github.com/luuuk/screwthereview-server/wiki>    
+  - **Mockups:** This directory contains our team's official UI Mockups for each page that we will be building for the application. It includes the landing page, search, category wheel, about, account and experience result pages.   
+  - **Reports:** This directory contains our team's weekly status reports for the course as well as a status report template.   
+  - **__mocks__:** This directory contains files that allow the testing CI to properly handle CSS and JSX formatting.
+  - **__tests__:** This directly contains all of the testing files for this application written with the Jest testing framework.    
+  - **node_modules:** These provide our build system with vital information about dependencies. These are automatically generated.    
+  - **public:** This folder contains the index.html file that allows the React application to be rendered during deployment. It also holds our static category data used in the category wheel features.    
+  - **src**: This folder contains all of the backend and frontend UI code. Under the React framework, each feature has its own Node.js class where both backend and frontend code are written. It also currently contains a sample test file, which will likely change and we implement a CI testing framework. 
+  - **.babelrc:** This file sets the Babel configurations to allow the testing CI to read files with JSX formatting.
+  - **netlify.toml::** This file contains one command that disables deployment on push to limit deployment via webhook only when all tests successfully pass.  
+  - **package.json**: This file specifies all of the dependencies that are required and allows them to be automatically built when the website is deployed without manual installation scripts. 
+  - **setupJest.js:** This file acts as a configuration for tests that require mocking in Jest. 
+  - **yarn.lock:** This file is auto-generated as dependencies are added and should not be edited.
+
+&nbsp; 
+
+## Building the Software
+
+## Testing the Software
+
+## Adding Tests
+
+## Building a Release
+
+## Issues & Pull Requests
