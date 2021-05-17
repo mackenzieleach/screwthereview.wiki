@@ -36,11 +36,35 @@ This section provides more details about each component of the client code repos
 
 &nbsp; 
 
-## Building the Software
+## Building & Running the Software
+Building the system can be done directly from the command line using Yarn. Building the project builds production for the app to the `build` folder and optimizes the build. Execute the following command: `yarn build`.
+
+&nbsp; 
+
+At this point, you are ready to deploy the application to a web browser using `localhost`. First, you will need to change to the `src` directory of the repository and run `yarn start`. The command line will print out any errors or warnings during complication. If successful, your default web browser will open `http://localhost:3000/` and you will be able to navigate all aspects of the website. If you would prefer to run on another port, you can use the command `PORT=XXXX yarn start` and specify the port number. The application supports being run on ports 3000, 3001 and 3002 in order for Auth0 log in and log out functionality to be supported. This application will automatically compile saved changes and render them on `http://localhost:3000/`.
+
+&nbsp; 
+
+For more information about how to navigate Screw the Review and its features, please visit the Screw the Review User Guide located in this repositories Wiki.
 
 &nbsp; 
 
 ## Testing the Software
+Yarn offers the ability to run Jest via the yarn command line interface. The most common commands to run tests are listed below:  
+- Run All Tests: `yarn test`
+- Run Specific Test: `yarn test __tests__/my-test.js`
+
+&nbsp;  
+
+There are many options that you can run these tests with. The most common include
+- `--debug`: prints debugging information about the Jest configuration.
+- `--collectCoverage`: Test coverage information should be collected and reported in the output.
+- `--help`: Shows help information about Jest and options
+- `--verbose`: Displays individual tests results in the test suite.
+
+&nbsp; 
+
+For a full list of options and their descriptions, visit <https://jestjs.io/docs/cli#running-from-the-command-line>.
 
 &nbsp; 
 
