@@ -4,7 +4,7 @@ Welcome to the Screw the Review Developer Guide! This guide is indented for deve
 
 ## Server Repository
 **Screw the Review Server:**  Screw the Review has a server with repository code hosted at <https://github.com/luuuk/screwthereview-server>. There are two options:
-- **Option 1**: You can follow the Developer Guide hosted at <https://github.com/luuuk/screwthereview-server/wiki>to spin up the server. This is recommended for developers who would like to make changes to the code in the server repository. 
+- **Option 1**: You can follow the Developer Guide hosted at <https://github.com/luuuk/screwthereview-server/wiki> to spin up the server. This is recommended for developers who would like to make changes to the code in the server repository. 
 - **Option 2**: You can continue through this guide without creating a local server. The Heroku server runs continually and supports both the official website and development environments with local host. This option is best if you are solely interested in contributing to the client code base.
 
 &nbsp; 
