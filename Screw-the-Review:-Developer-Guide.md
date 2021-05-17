@@ -5,14 +5,14 @@ Welcome to the Screw the Review Developer Guide! This guide is indented for deve
 ## Server Repository
 **Screw the Review Server:**  Screw the Review has a server with repository code hosted at <https://github.com/luuuk/screwthereview-server>. There are two options:
 - **Option 1**: You can follow the Developer Guide hosted at <https://github.com/luuuk/screwthereview-server/wiki>to spin up the server. This is recommended for developers who would like to make changes to the code in the server repository. 
-- **Option 2**: You can continue through this guide without creating a local server. The Heroku server runs continually and supports both the official website and development environments with local host. This option is best if you are soley interested in contributing to the client code base.
+- **Option 2**: You can continue through this guide without creating a local server. The Heroku server runs continually and supports both the official website and development environments with local host. This option is best if you are solely interested in contributing to the client code base.
 
 &nbsp; 
 
 ## Source Code 
 To obtain the source code for this repository and install the necessary packages needed, follow the steps below:
-1. **Create a Github Account:** If you do not have a Github Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create a repository. You will want to save your username and password as these will be needed later in cloning a repository. 
-1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/mackenzieleach/screwthereview.git`. If this is your first time cloning a repository from Github, you will be prompted to enter your username and password before proceeding. 
+1. **Create a GitHub Account:** If you do not have a GitHub Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create a repository. You will want to save your username and password as these will be needed later in cloning a repository. 
+1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/mackenzieleach/screwthereview.git`. If this is your first time cloning a repository from GitHub, you will be prompted to enter your username and password before proceeding. 
 1. **Install Node.js:** In order to use this application, you will need to have Node installed. You can do this by navigating to <https://nodejs.org/en/download/> and selecting the appropriate installer for your operating system. 
 1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
 1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
@@ -80,14 +80,18 @@ For more information on how to write tests with Jest, you can visit their docume
 &nbsp; 
 
 ## Building a Release
+Building a new release for Screw the Review is very simple and only requires a few steps.
+1. **Test Locally:** You should run `yarn test` locally to ensure all tests you have written for your code are passing. Pull requests that contain untested code will be rejected. 
+1. **Pull Request:** You will need to push your changes to your local branch and create a pull request to the main branch. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. Once the pull request has been created, a GitHub Action will again run the test suite and report any errors found. The pull request will be reviewed by a repository maintainer and changes may be requested if needed.
+1. **Netlify CI:** If your pull request is approved, a repository maintainer will merge the changes. On merge, a GitHub Action is triggered and will request a web-hook from Netlify where the changes to the code base will be automatically deployed. After a few minutes, the changes will be live and you can visit the website at <https://screwthereview.netlify.app/>. 
 
 &nbsp; 
 
 ## Issues & Pull Requests
-If you encounter a bug, you may create a **Github Issue** to report the bug. Your issue should include a descriptive title, the exact steps you took to encounter the bug, what operating system and browser you are using, and any applicable screenshots of the bug. 
+If you encounter a bug, you may create a **GitHub Issue** to report the bug. Your issue should include a descriptive title, the exact steps you took to encounter the bug, what operating system and browser you are using, and any applicable screenshots of the bug. 
 
 &nbsp; 
 
-This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a **Github Issue**. Once you have added your code, you can create a **pull request**. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The pull request will be reviewed by a repository maintainer and changes may be requested if needed.
+This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a **GitHub Issue**. Once you have added your code, you can create a **pull request**. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The pull request will be reviewed by a repository maintainer and changes may be requested if needed.
 
 &nbsp; 
