@@ -33,6 +33,16 @@ The landing page is the first page you will see as a user and gives a brief over
 &nbsp;
 
 ### Experience Result
+After using either the Search or Roulette features, you will be directed to a page displaying your experience result. On this page, you will see information about your experience including:
+- An image of the experience
+- A description of the experience
+- The hours of the experience
+- The phone, website, tags and price level
+- An interactive Google Maps widget and "Get Directions" button **(These two features are currently in development and are not yet available!)** 
+
+&nbsp;
+
+If you would like to find a different experience, using the "Back" button will redirect you back to either Search or Roulette. **(This feature is currently in development and is not yet available!)**. The experience you have viewed will be available under the Account page's viewing history if you wish to return to it at a later point. 
 
 &nbsp;
 
