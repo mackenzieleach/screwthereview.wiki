@@ -13,6 +13,38 @@ Screw the Review is a web application that can be accessed at <https://screwther
 &nbsp;
 
 ## Using the Software
+This section will take you through using and navigating the major pages and features in Screw the Review. Some aspects of features are still under development as indicated in this section and will be available at a later date.
+
+&nbsp;
+
+### Landing Page
+The landing page is the first page you will see as a user and gives a brief overview of the website. From here, you can use the cards on the right or the navigation bar to visit the other pages and features. There are two major components on this page:
+1. **Log In/Log Out:** Screw the Review uses Auth0's secure user management system to allow you to create a profile. Select the yellow "Log In" button to start the process of creating an account if you are a new user, or to sign into your existing account. Auth0 supports the use of Google for log in as well. Once completed, you will be redirected back to the landing page. If you'd like to log out of your account, select the yellow "Log Out" button.
+1. **Contact:** Clicking on the Contact button will open up a new window with a contact form. You will need to include your name, email and the message you would like to send. A member of the development team will get back to you via the email address you provide on the form.
+
+&nbsp;
+
+### Roulette
+
+&nbsp;
+
+### Search
+
+&nbsp;
+
+### Experience Result
+
+&nbsp;
+
+### About Page
+This page is a brief overview of this application that was developed as part of CSE 403: Software Engineering at the University of Washington. You can meet the team of developers that worked on the application and see what our roles were in the team!
+
+&nbsp;
+
+### Account Page
+**This page is still under development and the features that are described here are not yet available!**   
+
+The Account page allows you to view and manage your profile. It will display your profile picture, name, username and email address. The yellow "Edit Profile" button will allow you to edit the content of the profile through Auth0's secure user management system. On the right-hand side of the page, you will see a pane with your recent viewing history for experience results. You can click on each experience to be redirected to the experience result page if you'd like to see more information about that experience. 
 
 &nbsp;
 
