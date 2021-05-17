@@ -13,9 +13,6 @@ Welcome to the Screw the Review Developer Guide! This guide is indented for deve
 To obtain the source code for this repository and install the necessary packages needed, follow the steps below:
 1. **Create a GitHub Account:** If you do not have a GitHub Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create a repository. You will want to save your username and password as these will be needed later in cloning a repository. 
 1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/mackenzieleach/screwthereview.git`. If this is your first time cloning a repository from GitHub, you will be prompted to enter your username and password before proceeding. 
-1. **Install Node.js:** In order to use this application, you will need to have Node installed. You can do this by navigating to <https://nodejs.org/en/download/> and selecting the appropriate installer for your operating system. 
-1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
-1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
 
 &nbsp; 
 
@@ -33,6 +30,17 @@ This section provides more details about each component of the client code repos
   - **package.json**: This file specifies all of the dependencies that are required and allows them to be automatically built when the website is deployed without manual installation scripts. 
   - **setupJest.js:** This file acts as a configuration for tests that require mocking in Jest. 
   - **yarn.lock:** This file is auto-generated as dependencies are added and should not be edited.
+
+&nbsp; 
+
+## Getting Started
+There are a few important things that you will need to do before you start making changes to the code:
+1. **Install Node.js:** In order to use this application, you will need to have Node installed. You can do this by navigating to <https://nodejs.org/en/download/> and selecting the appropriate installer for your operating system. 
+1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
+1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
+1. **Checkout a New Branch:** You will need to checkout a new branch by using the command `git checkout -b <branch-name>`. On this branch you can edit, commit and push your code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch. 
+1. **Airbnb Style Guide:** This repository uses the [Airbnb Style Guide](https://github.com/airbnb/javascript) for Javascript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
+
 
 &nbsp; 
 
