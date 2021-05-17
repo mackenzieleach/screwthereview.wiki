@@ -3,10 +3,12 @@ Welcome to the Screw the Review User Guide! This guide is for those who are inte
 &nbsp;
 
 ## Screw the Review: Overview
+Don't know what you want to do today? Screw the Review is a web application designed to provide you with new experiences by generating an experience based on a small selection of filters. In the Roulette feature, you will spin for a category that is used with location to provide an experience. In the search feature, you can select a keyword, location, price and search radius and an experience is returned matching those filters. The web application is also designed to be mobile-friendly, so you can take the application on-the-go. Screw that review and experience something new!
 
 &nbsp;
 
 ## Running the Application
+Screw the Review is a web application that can be accessed at <https://screwthereview.netlify.app/> from your favorite web browser on your phone or computer. 
 
 &nbsp;
 
