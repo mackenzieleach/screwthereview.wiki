@@ -49,7 +49,7 @@ The Account page allows you to view and manage your profile. It will display you
 &nbsp;
 
 ## Report a Bug
-If you encounter a bug, we want to hear from you! To submit a bug report, you can visit this application's [GitHub Issues](https://github.com/mackenzieleach/screwthereview/issues). To open a new issue, select the green `New issue` button located on the right-hand side of the page. Your issue should include a descriptive title, the exact steps you took to encounter the bug, what operating system and browser you are using, and any applicable screenshots of the bug. If more information is needed, a maintainer of the repository will respond to the GitHub Issue and ask for more information. 
+If you encounter a bug, we want to hear from you! To submit a bug report, you can visit this application's [GitHub Issues](https://github.com/mackenzieleach/screwthereview/issues). To open a new issue, select the green `New issue` button located on the right-hand side of the page. The issue has a template that will indicate the exact information that is needed in the bug report. If more information is needed, a maintainer of the repository will respond to the GitHub Issue and ask for more information. 
 
 &nbsp;
 
