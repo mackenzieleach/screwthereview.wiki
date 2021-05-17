@@ -1,4 +1,3 @@
-# Screw the Review: Developer Guide
 Welcome to the Screw the Review Developer Guide! This guide is indented for developers that would like to contribute to the client code base for our application. After completing this guide, you be able to run all tests in the repository and deploy the website to http://localhost:3000/ from your computer. If you chose, you will also be able to spin up a local server <https://github.com/luuuk/screwthereview-server>, although this is not necessary to interact with the client code in this repository. 
 
 &nbsp; 
