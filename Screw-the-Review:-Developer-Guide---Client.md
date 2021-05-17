@@ -40,7 +40,7 @@ There are a few important things that you will need to do before you start makin
 1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
 1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
 1. **Checkout a New Branch:** You will need to checkout a new branch by using the command `git checkout -b <branch-name>`. On this branch you can edit, commit and push your code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch. 
-1. **Airbnb Style Guide:** This repository uses the [Airbnb Style Guide](https://github.com/airbnb/javascript) for Javascript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
+1. **Airbnb Style Guide:** This repository uses the [Airbnb Style Guide](https://github.com/airbnb/javascript) for JavaScript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
 
 
 &nbsp; 
