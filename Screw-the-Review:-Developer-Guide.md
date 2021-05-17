@@ -10,8 +10,8 @@ Welcome to the Screw the Review Developer Guide! This guide is indented for deve
 &nbsp; 
 
 ## Source Code 
-To obtain the source code for this repository and install the necessary packages needed, follow the steps below:
-1. **Create a GitHub Account:** If you do not have a GitHub Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create a repository. You will want to save your username and password as these will be needed later in cloning a repository. 
+To obtain the source code for this repository:
+1. **Create a GitHub Account:** If you do not have a GitHub Account, you will need to create one to be able to clone the repository. Navigate to <https://github.com/> and create an account. You will want to save your username and password as these will be needed later in cloning a repository. 
 1. **Clone the Repository:** You will need to clone the repository to your local machine. Open the command line and change to the directory you would like the repository code to be placed in. Once in the directory, run the command `git clone https://github.com/mackenzieleach/screwthereview.git`. If this is your first time cloning a repository from GitHub, you will be prompted to enter your username and password before proceeding. 
 
 &nbsp; 
@@ -100,6 +100,6 @@ If you encounter a bug, you may create a [GitHub Issue](https://github.com/macke
 
 &nbsp; 
 
-This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a [GitHub Issue](https://github.com/mackenzieleach/screwthereview/issues). Click the green icon `New pull request` and set `compare:` to your branch. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The pull request will be reviewed by a repository maintainer and changes may be requested if needed. 
+This repository also welcomes pull requests for bug fixes. Prior to editing the code base to correct a bug, you should follow the steps above to create a [GitHub Issue](https://github.com/mackenzieleach/screwthereview/issues). Click the green icon `New pull request` and set `compare:` to your branch. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. The [pull request](https://github.com/mackenzieleach/screwthereview/pulls) will be reviewed by a repository maintainer and changes may be requested if needed. 
 
 &nbsp; 
