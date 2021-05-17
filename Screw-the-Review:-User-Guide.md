@@ -25,6 +25,10 @@ The landing page is the first page you will see as a user and gives a brief over
 &nbsp;
 
 ### Roulette
+The Roulette feature allows you to spin an interactive wheel loaded with different categories of experiences. To use this feature, you will:
+1. **Select Location:** Using the location bar, begin typing the city you would like the experience to be located in. You will see an option to autofill the location as you type. (This functionality is not yet available and is currently limited to a drop-down menu of cities in Washington State). 
+2. **Spin the Wheel:** Hit the yellow "Screw that Review" button to spin the wheel for a category. If you'd prefer another category, you can use the same button to continue to spin the wheel. 
+3. **Get your Experience:** To see your experience, hit the yellow "Get my Result" button. You will be redirected to the Experience Result page. 
 
 &nbsp;
 
