@@ -69,6 +69,13 @@ For a full list of options and their descriptions, visit <https://jestjs.io/docs
 &nbsp; 
 
 ## Adding Tests
+Adding tests with the Jest Testing Framework is a very simple process. The `__tests__` folder is where all tests are located and `yarn test` is configured to run all files in this folder. 
+- To add a new class for testing, navigate to the `__tests__` folder and create a new `.js` file with the name of the component you will be adding tests for.
+- To add tests for an existing component, navigate to the `__tests__` folder and open the file for the component you would like to add tests for. You should follow the existing style in the file as you add new tests.
+
+&nbsp; 
+
+For more information on how to write tests with Jest, you can visit their documentation at <https://jestjs.io/docs/getting-started>.
 
 &nbsp; 
 
