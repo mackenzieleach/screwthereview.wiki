@@ -19,12 +19,12 @@ To obtain the source code for this repository:
 ## Repository Structure
 This section provides more details about each component of the client code repository. For more information about the sever repository, please visit the developer guide located at <https://github.com/luuuk/screwthereview-server/wiki>   
   - **.github/workflows**: This folder contains the YAML scripts that run this GitHub Actions for this repository. 
-  - **Mockups:** This directory contains our team's official UI Mockups of each page that we will be building for the application. It includes the landing page, search, category wheel, about, account and experience result pages.   
+  - **Mockups:** This directory contains our team's official UI Mockups of each page that we will be building for the application. It includes the landing page, search, Roulette, about, account and experience result pages.   
   - **Reports:** This directory contains our team's weekly status reports for the course, as well as a status report template.   
   - **__mocks__:** This directory contains files that allow the testing CI to properly handle CSS and JSX formatting.
   - **__tests__:** This directory contains all of the testing files for this application written with the Jest testing framework.    
   - **node_modules:** These provide our build system with vital information about dependencies. These are automatically generated.    
-  - **public:** This folder contains the index.html file that allows the React application to be rendered during deployment. It also holds our static category data used in the category wheel features.    
+  - **public:** This folder contains the index.html file that allows the React application to be rendered during deployment. It also holds our static category data used in the Roulette wheel features.    
   - **src**: This folder contains all of the backend and frontend UI code. Under the React framework, each feature has its own Node.js class where both backend and frontend code are written. Also contained in the folder are the test files for each page of the application.
   - **.babelrc:** This file sets the Babel configurations to allow the testing CI to read files with JSX formatting.
   - **netlify.toml::** This file contains one command that disables deployment on push to limit deployment via webhook only when all tests successfully pass.  
