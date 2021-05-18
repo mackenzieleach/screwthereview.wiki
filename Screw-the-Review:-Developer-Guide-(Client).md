@@ -1,4 +1,4 @@
-Welcome to the Screw the Review Developer Guide! This guide is indented for developers that would like to contribute to the client code base for our application. After completing this guide, you be able to run all tests in the repository and deploy the website to http://localhost:3000/ from your computer. If you chose, you will also be able to spin up a local server <https://github.com/luuuk/screwthereview-server>, although this is not necessary to interact with the client code in this repository. 
+Welcome to the Screw the Review Developer Guide! This guide is intended for developers that would like to contribute to the client code base for our application. After completing this guide, you be able to run all tests in the repository and deploy the website to http://localhost:3000/ from your computer. If you choose, you will also be able to spin up a local server <https://github.com/luuuk/screwthereview-server>, although this is not necessary to interact with the client code in this repository. 
 
 &nbsp; 
 
@@ -19,13 +19,13 @@ To obtain the source code for this repository:
 ## Repository Structure
 This section provides more details about each component of the client code repository. For more information about the sever repository, please visit the developer guide located at <https://github.com/luuuk/screwthereview-server/wiki>   
   - **.github/workflows**: This folder contains the YAML scripts that run this GitHub Actions for this repository. 
-  - **Mockups:** This directory contains our team's official UI Mockups for each page that we will be building for the application. It includes the landing page, search, category wheel, about, account and experience result pages.   
-  - **Reports:** This directory contains our team's weekly status reports for the course as well as a status report template.   
+  - **Mockups:** This directory contains our team's official UI Mockups of each page that we will be building for the application. It includes the landing page, search, category wheel, about, account and experience result pages.   
+  - **Reports:** This directory contains our team's weekly status reports for the course, as well as a status report template.   
   - **__mocks__:** This directory contains files that allow the testing CI to properly handle CSS and JSX formatting.
-  - **__tests__:** This directly contains all of the testing files for this application written with the Jest testing framework.    
+  - **__tests__:** This directory contains all of the testing files for this application written with the Jest testing framework.    
   - **node_modules:** These provide our build system with vital information about dependencies. These are automatically generated.    
   - **public:** This folder contains the index.html file that allows the React application to be rendered during deployment. It also holds our static category data used in the category wheel features.    
-  - **src**: This folder contains all of the backend and frontend UI code. Under the React framework, each feature has its own Node.js class where both backend and frontend code are written. It also currently contains a sample test file, which will likely change and we implement a CI testing framework. 
+  - **src**: This folder contains all of the backend and frontend UI code. Under the React framework, each feature has its own Node.js class where both backend and frontend code are written. Also contained in the folder are the test files for each page of the application.
   - **.babelrc:** This file sets the Babel configurations to allow the testing CI to read files with JSX formatting.
   - **netlify.toml::** This file contains one command that disables deployment on push to limit deployment via webhook only when all tests successfully pass.  
   - **package.json**: This file specifies all of the dependencies that are required and allows them to be automatically built when the website is deployed without manual installation scripts. 
@@ -38,7 +38,7 @@ This section provides more details about each component of the client code repos
 There are a few important things that you will need to do before you start making changes to the code:
 1. **Install Node.js:** In order to use this application, you will need to have Node installed. You can do this by navigating to <https://nodejs.org/en/download/> and selecting the appropriate installer for your operating system. 
 1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
-1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
+1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using a Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
 1. **Checkout a New Branch:** You will need to checkout a new branch by using the command `git checkout -b <branch-name>`. On this branch you can edit, commit and push your code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch. 
 1. **Airbnb Style Guide:** This repository uses the [Airbnb Style Guide](https://github.com/airbnb/javascript) for JavaScript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
 
@@ -90,7 +90,7 @@ For more information on how to write tests with Jest, you can visit their docume
 ## Building a Release
 Building a new release for Screw the Review is very simple and only requires a few steps.
 1. **Test Locally:** You should run `yarn test` locally to ensure all tests you have written for your code are passing. Pull requests that contain untested code will be rejected. 
-1. **Pull Request:** You will need to push your changes to your local branch and create a pull request to the main branch. It must include a descriptive title and a description of the specific changes you made and how it resolved the bug. Once the pull request has been created, a GitHub Action will again run the test suite and report any errors found. The pull request will be reviewed by a repository maintainer and changes may be requested if needed.
+1. **Pull Request:** You will need to push your changes to your local branch and create a pull request to the main branch. It must include a descriptive title, a description of the specific changes you made and how it resolved the bug. Once the pull request has been created, a GitHub Action will again run the test suite and report any errors found. The pull request will be reviewed by a repository maintainer and changes may be requested if needed.
 1. **Netlify CI:** If your pull request is approved, a repository maintainer will merge the changes. On merge, a GitHub Action is triggered and will request a web-hook from Netlify where the changes to the code base will be automatically deployed. After a few minutes, the changes will be live and you can visit the website at <https://screwthereview.netlify.app/>. 
 
 &nbsp; 
