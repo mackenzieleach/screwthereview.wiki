@@ -36,8 +36,8 @@ The Roulette feature allows you to spin an interactive wheel loaded with differe
 The Search feature allows you to generate a new experiences using a small set of features for a more customized experience. To use this feature, you will:
 1. **Enter Keyword:** You can enter a keyword like "hiking" or "coffee" if you would like a more specific type of experience. You can leave this bar blank if you wish. 
 1. **Select Location:** Using the location bar, begin typing the city you would like the experience to be located in. You will see an option to autofill the location as you type. (This functionality is not yet available and is currently limited to a drop-down menu of cities in Washington State). 
-1. **Select Price Level:** You have the option to chose how expensive you want the experience to be. One dollar sign is the least expensive and four dollar signs are the most expensive experiences. 
-1. **Select Search Radius:** You can chose to limit your experience to 5, 10, 15 or 20 miles from the city you have selected for your experience. If you do not select a radius, a result will be returned from anywhere within the bounds of the city you have chosen. 
+1. **Select Price Level:** You have the option to choose how expensive you want the experience to be. One dollar sign is the least expensive and four dollar signs are the most expensive experiences. 
+1. **Select Search Radius:** You can choose to limit your experience to 5, 10, 15 or 20 miles from the city you have selected for your experience. If you do not select a radius, a result will be returned from anywhere within the bounds of the city you have chosen. 
 1. **Get your Experience:** To see your experience, hit the yellow "Screw that Review" button. You will be redirected to the experience result page.
 
 &nbsp;
