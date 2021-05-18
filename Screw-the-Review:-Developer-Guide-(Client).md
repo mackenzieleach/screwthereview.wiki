@@ -5,7 +5,7 @@ Welcome to the Screw the Review Developer Guide! This guide is indented for deve
 ## Server Repository
 **Screw the Review Server:**  Screw the Review has a server with repository code hosted at <https://github.com/luuuk/screwthereview-server>. There are two options:
 - **Option 1**: You can follow the Developer Guide hosted at <https://github.com/luuuk/screwthereview-server/wiki> to spin up the server. This is recommended for developers who would like to make changes to the code in the server repository. 
-- **Option 2**: You can continue through this guide without creating a local server. The Heroku server runs continually and supports both the official website and development environments with local host. This option is best if you are solely interested in contributing to the client code base.
+- **Option 2**: You can enter development mode and use the local development server by following the instructions in "Building and Running the Software" below. This is the best option for developers interested in only making changes to the client code base. 
 
 &nbsp; 
 
@@ -49,7 +49,7 @@ Building the system can be done directly from the command line using Yarn. Build
 
 &nbsp; 
 
-At this point, you are ready to deploy the application to a web browser using `localhost`. First, you will need to change to the `src` directory of the repository and run `yarn start`. The command line will print out any errors or warnings during complication. If successful, your default web browser will open `http://localhost:3000/` and you will be able to navigate all aspects of the website. If you would prefer to run on another port, you can use the command `PORT=XXXX yarn start` and specify the port number. The application supports being run on ports 3000, 3001 and 3002 in order for Auth0 log in and log out functionality to be supported. This application will automatically compile saved changes and render them on `http://localhost:3000/`.
+At this point, you are ready to deploy the application to a web browser using `localhost`. First, you will need to change to the `src` directory of the repository and run either `REACT_APP_DEV_MODE=1 yarn start` (Mac) or REACT_APP_DEV_MODE=1 && yarn start (Windows). The command line will print out any errors or warnings during complication and connect to the server in development mode. If successful, your default web browser will open `http://localhost:3000/` and you will be able to navigate all aspects of the website. If you would prefer to run on another port, you can use the command `PORT=XXXX yarn start` and specify the port number. The application supports being run on ports 3000, 3001 and 3002 in order for Auth0 log in and log out functionality to be supported. This application will automatically compile saved changes and render them on `http://localhost:3000/`.
 
 &nbsp; 
 
