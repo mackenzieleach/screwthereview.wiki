@@ -36,8 +36,9 @@ This section provides more details about each component of the client code repos
 
 ## Getting Started
 There are a few important things that you will need to do before you start making changes to the code:
+1. **Install Git for GitBash:** To eliminate issues with OS dependent commands, we recommend using GitBash to follow this guide. You can follow the instructions to download Git at <https://git-scm.com/downloads>, which will install the GitBash terminal. 
 1. **Install Node.js:** In order to use this application, you will need to have Node installed. You can do this by navigating to <https://nodejs.org/en/download/> and selecting the appropriate installer for your operating system. 
-1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies.
+1. **Install Yarn via NPM:** Running the command `npm install yarn` will add the yarn package manager that is used in this project to install all dependencies. If this is unsuccessful, you may need to use the global command to bypass system permissions issues. You can instead run the command `npm install -g yarn`.
 1. **Install Dependencies:** Running `yarn install` will install all dependencies listed in the package.json file that will be needed for development. If you are using a Mac, you will need to run the command `brew install yarn`. For information about yarn's command line interface, visit their documentation: <https://classic.yarnpkg.com/en/docs/cli/>.
 1. **Checkout a New Branch:** You will need to checkout a new branch by using the command `git checkout -b <branch-name>`. On this branch, you can edit, commit, and push changes to your code. You will need to run the command `git push -set-upstream origin branch-name` the first time you push changes to your new branch. 
 1. **Airbnb Style Guide:** This repository adheres to the [Airbnb Style Guide](https://github.com/airbnb/javascript) for JavaScript. It is recommended to use [Eslint](https://eslint.org/) to automatically enforce this style guide as you code. You can follow the steps in [Eslint's User Guide](https://eslint.org/docs/user-guide/getting-started) to set up your environment and select the Airbnb Style guide.
@@ -51,7 +52,7 @@ Building the system can be done directly from the command line using Yarn. Build
 
 At this point, you are ready to deploy the application to a web browser using `localhost`. First, you will need to change to the `src` directory of the repository. From here, you are able to start the client in dev mode (communicating with the server running locally on port 5000) or in normal mode (communicating with the Heroku-deployed server). To start in dev mode, run `REACT_APP_DEV_MODE=1 yarn start` (Mac) or `REACT_APP_DEV_MODE=1 && yarn start` (Windows). For normal mode, simply omit the `REACT_APP_DEV_MODE` variable and run `yarn start`. 
 
-The command line will print out any errors or warnings during compilation. If successful, your default web browser will open `http://localhost:3000/` and you will be able to navigate all aspects of the website. If you would prefer to run on another port, you can use the command `PORT=XXXX yarn start` and specify the port number. The application supports being run on ports 3000, 3001, and 3002 in order for Auth0 log in and log out functionality to be supported. This application will automatically recompile on saved changes and render them to the client at `http://localhost:3000/`.
+The command line will print out any errors or warnings during compilation. If successful, your default web browser will open `http://localhost:3000/` and you will be able to navigate all aspects of the website. If you would prefer to run on another port, you can use the command `PORT=XXXX yarn start` and specify the port number (i.e. 3000). The application supports being run on ports 3000, 3001, and 3002 in order for Auth0 log in and log out functionality to be supported. This application will automatically recompile on saved changes and render them to the client at `http://localhost:3000/`.
 
 &nbsp; 
 
@@ -60,9 +61,7 @@ For more information about how to navigate Screw the Review and its features, pl
 &nbsp; 
 
 ## Testing the Software
-Yarn offers the ability to run Jest tests via the yarn command-line interface. The most common commands to run tests are listed below:  
-- Run All Tests: `yarn test`
-- Run Specific Test: `yarn test __tests__/my-test.js`
+Yarn offers the ability to run Jest tests via the yarn command-line interface by using the command `yarn test`. You should make sure that you have followed the prerequisites above and have ran `yarn install` to ensure all modules used in this application and in testing have been installed. You should also make sure to run `yarn build` to ensure you have an optimized build package for testing. 
 
 &nbsp;  
 
